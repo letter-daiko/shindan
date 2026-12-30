@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Google tag (gtag.js) : GA4 access measurement. Replace G-DCVHL9J243 with the issued measurement ID before publishing. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCVHL9J243"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCVHL9J243');
+    </script>
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>無料レター診断｜社労士事務所向け 月次レター代行</title>
+    <meta name="description" content="社労士事務所向けの無料レター診断。いまの発信の状態を、2営業日以内にメールでお返しします。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-soft: #f4f6fa;
+        --bg-band: #eef1f7;
+        --ink: #232a35;
+        --ink-soft: #4a5464;
+        --navy: #16305c;
+        --navy-deep: #10254a;
+        --navy-ink: #16305c;
+        --line: #d7dde8;
+        --line-strong: #b9c4d6;
+        --accent: #8a6d2f;
+        --cta-bg: #16305c;
+        --cta-bg-hover: #0f2549;
+        --cta-ink: #ffffff;
+        --check-bg: #16305c;
+        --card-bg: #ffffff;
+        --table-head-bg: #16305c;
+        --table-head-ink: #ffffff;
+        --footer-bg: #10254a;
+        --footer-ink: #dbe3f0;
+        --footer-ink-soft: #9fb0ca;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c1526;
+          --bg-soft: #101c33;
+          --bg-band: #13223d;
+          --ink: #e9edf4;
+          --ink-soft: #b3bfd2;
+          --navy: #7ea2dd;
+          --navy-deep: #a9c2e8;
+          --navy-ink: #d7e2f2;
+          --line: #2a3a58;
+          --line-strong: #3c517a;
+          --accent: #c9a959;
+          --cta-bg: #2c4f8f;
+          --cta-bg-hover: #38639f;
+          --cta-ink: #ffffff;
+          --check-bg: #2c4f8f;
+          --card-bg: #101c33;
+          --table-head-bg: #1d3560;
+          --table-head-ink: #eef2f9;
+          --footer-bg: #081020;
+          --footer-ink: #d7e0ef;
+          --footer-ink-soft: #8fa3c2;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.9;
+        letter-spacing: 0.02em;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .serif { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif; }
+
+      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+        border-bottom: 1px solid var(--line);
+        padding: 56px 0 48px;
+        text-align: center;
+      }
+      .hero h1 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-weight: 700;
+        font-size: clamp(23px, 6vw, 40px);
+        line-height: 1.55;
+        color: var(--navy-deep);
+        margin: 0 0 20px;
+      }
+      .hero h1 .line { display: block; }
+      .hero .sub {
+        font-size: 15px;
+        color: var(--ink-soft);
+        margin: 0 0 32px;
+      }
+
+      /* ---------- CTA ---------- */
+      .cta { text-align: center; }
+      .cta a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 56px;
+        padding: 14px 36px;
+        background: var(--cta-bg);
+        color: var(--cta-ink);
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-decoration: none;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(16, 37, 74, 0.18);
+        transition: background 0.15s ease;
+      }
+      .cta a:hover, .cta a:focus-visible { background: var(--cta-bg-hover); }
+      .cta a .arrow { font-weight: 400; }
+      @media (max-width: 560px) {
+        .cta a { width: 100%; padding: 14px 16px; font-size: 16px; }
+      }
+      .cta-band {
+        background: var(--bg-band);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 36px 0;
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 52px 0 8px; }
+      section:last-of-type { padding-bottom: 8px; }
+      h2 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: clamp(21px, 5vw, 26px);
+        font-weight: 700;
+        color: var(--navy-deep);
+        line-height: 1.5;
+        margin: 0 0 8px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid var(--navy);
+        position: relative;
+      }
+      h2::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        width: 72px;
+        border-bottom: 2px solid var(--accent);
+      }
+      h3 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--navy-deep);
+        margin: 36px 0 12px;
+      }
+      p { margin: 0 0 18px; }
+      .lead-statement {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: clamp(17px, 4.4vw, 20px);
+        font-weight: 600;
+        line-height: 1.8;
+        color: var(--navy-deep);
+        margin: 26px 0 22px;
+      }
+      .note-box {
+        background: var(--bg-soft);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px 24px;
+        margin: 28px 0 10px;
+      }
+      .note-box h3 { margin-top: 0; }
+      .note-box p:last-child { margin-bottom: 0; }
+
+      /* ---------- Checklist ---------- */
+      ul.checks { list-style: none; margin: 24px 0 20px; padding: 0; }
+      ul.checks li {
+        position: relative;
+        padding: 14px 16px 14px 52px;
+        background: var(--card-bg);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin-bottom: 12px;
+        line-height: 1.8;
+      }
+      ul.checks li .box {
+        position: absolute;
+        left: 16px;
+        top: 17px;
+        width: 22px;
+        height: 22px;
+        border-radius: 4px;
+        background: var(--check-bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      ul.checks li .box svg { width: 13px; height: 13px; display: block; }
+      .closing-line {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--navy-deep);
+        line-height: 1.85;
+        margin: 26px 0 6px;
+      }
+
+      /* ---------- Numbered lists ---------- */
+      ol.numbered { list-style: none; margin: 24px 0 20px; padding: 0; counter-reset: step; }
+      ol.numbered > li {
+        position: relative;
+        padding: 4px 0 20px 52px;
+        margin-bottom: 4px;
+      }
+      ol.numbered > li::before {
+        counter-increment: step;
+        content: counter(step);
+        position: absolute;
+        left: 0;
+        top: 2px;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 1.5px solid var(--navy);
+        color: var(--navy-ink);
+        font-family: "Noto Serif JP", serif;
+        font-weight: 700;
+        font-size: 17px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--card-bg);
+      }
+      ol.numbered > li .item-title { font-weight: 700; color: var(--navy-deep); }
+
+      /* ---------- Plain bullet / definition lists ---------- */
+      ul.dots { list-style: none; margin: 18px 0 20px; padding: 0; }
+      ul.dots li { position: relative; padding-left: 20px; margin-bottom: 10px; line-height: 1.85; }
+      ul.dots li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 0.72em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--navy);
+      }
+      dl.facts {
+        margin: 24px 0 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      dl.facts .row { display: flex; }
+      dl.facts .row + .row { border-top: 1px solid var(--line); }
+      dl.facts dt {
+        flex: 0 0 168px;
+        background: var(--bg-soft);
+        color: var(--navy-deep);
+        font-weight: 700;
+        padding: 14px 18px;
+        line-height: 1.7;
+      }
+      dl.facts dd { margin: 0; padding: 14px 18px; line-height: 1.7; flex: 1; }
+      @media (max-width: 560px) {
+        dl.facts .row { flex-direction: column; }
+        dl.facts dt { flex: none; padding: 10px 16px 2px; background: transparent; }
+        dl.facts dd { padding: 0 16px 12px; }
+      }
+
+      /* ---------- Price table ---------- */
+      .price-table { width: 100%; border-collapse: collapse; margin: 22px 0 14px; font-size: 15px; }
+      .price-table th, .price-table td { border: 1px solid var(--line-strong); padding: 14px 16px; text-align: left; vertical-align: top; line-height: 1.75; }
+      .price-table thead th { background: var(--table-head-bg); color: var(--table-head-ink); font-weight: 700; }
+      .price-table .plan-name { font-weight: 700; color: var(--navy-deep); white-space: nowrap; }
+      .price-table .price { font-weight: 700; color: var(--navy-deep); white-space: nowrap; }
+      .price-table tr.standard td { background: var(--bg-soft); }
+      @media (max-width: 640px) {
+        .price-table, .price-table tbody, .price-table tr, .price-table td { display: block; width: 100%; }
+        .price-table thead { display: none; }
+        .price-table tr { border: 1px solid var(--line-strong); border-radius: 8px; margin-bottom: 14px; overflow: hidden; }
+        .price-table td { border: none; padding: 6px 16px; }
+        .price-table td:first-child { padding-top: 14px; }
+        .price-table td:last-child { padding-bottom: 14px; }
+        .price-table td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 12px;
+          font-weight: 700;
+          color: var(--ink-soft);
+          letter-spacing: 0.06em;
+          margin-bottom: 2px;
+        }
+        .price-table .plan-name, .price-table .price { white-space: normal; }
+      }
+
+      /* ---------- Sample letters ---------- */
+      .sample {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 20px 22px;
+        margin-bottom: 14px;
+        background: var(--card-bg);
+      }
+      .sample .sample-title { font-weight: 700; color: var(--navy-deep); margin-bottom: 6px; }
+      .sample p { margin: 0; }
+
+      /* ---------- FAQ ---------- */
+      .faq-item { border-bottom: 1px solid var(--line); padding: 20px 0 4px; }
+      .faq-item:first-of-type { padding-top: 8px; }
+      .faq-q { font-weight: 700; color: var(--navy-deep); margin: 0 0 8px; display: flex; gap: 10px; }
+      .faq-q .qmark {
+        flex: 0 0 auto;
+        font-family: "Noto Serif JP", serif;
+        color: var(--accent);
+        font-weight: 700;
+      }
+      .faq-a { margin: 0 0 16px; padding-left: 34px; }
+      @media (max-width: 560px) { .faq-a { padding-left: 0; } }
+
+      /* ---------- Final CTA ---------- */
+      .final-cta {
+        margin-top: 56px;
+        background: var(--footer-bg);
+        color: #ffffff;
+        text-align: center;
+        padding: 52px 20px 56px;
+      }
+      .final-cta p {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: clamp(18px, 4.8vw, 23px);
+        font-weight: 600;
+        line-height: 1.8;
+        margin: 0 auto 30px;
+        max-width: 640px;
+      }
+      .final-cta .cta a { background: #ffffff; color: var(--navy-deep); box-shadow: none; }
+      .final-cta .cta a:hover, .final-cta .cta a:focus-visible { background: #dbe3f0; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        background: var(--footer-bg);
+        color: var(--footer-ink);
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        padding: 30px 0 40px;
+        font-size: 14px;
+        line-height: 1.9;
+      }
+      footer p { margin: 0 0 6px; }
+      footer a { color: var(--footer-ink); }
+      footer .foot-note { color: var(--footer-ink-soft); font-size: 13px; margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+
+    <!-- ① 最上部 -->
+    <header class="hero">
+      <div class="wrap">
+        <h1>
+          <span class="line">顧問先に、定期的に届けたい。</span>
+          <span class="line">でも、書く時間がない。</span>
+        </h1>
+        <p class="sub">その発信、いまの状態を無料で診断します。返信は2営業日以内です。</p>
+        <div class="cta">
+          <a href="https://tally.so/r/8NeOGO" target="_blank" rel="noopener">無料レター診断に申し込む <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+
+      <!-- ② なぜ、月次レター代行をやるのか -->
+      <section aria-labelledby="sec-why">
+        <h2 id="sec-why">なぜ、月次レター代行をやるのか</h2>
+        <p class="lead-statement">顧問先への定期連絡は、月に2回、届いた原稿に目を通すことさえできればいい。<br />そんな形をつくるために、社労士事務所向けの月次レター代行をしています。</p>
+        <p>社労士の先生は、法改正のたびに、顧問先へ伝えたいことを抱えています。たとえば2027年10月に始まる、パート・アルバイトの社会保険の適用拡大。知らないまま届出が漏れると、会社はあとから保険料をさかのぼって納めることになります。こういう変更こそ、先生から早めに届いてほしい情報です。</p>
+        <p>けれども、それを伝える文章を書く時間は、日々の手続きと相談が終わったあとにしか残りません。事務所だよりやメルマガが続かないのは、書く力が足りないからではなく、書く時間がいつも後回しになるからだと考えています。</p>
+        <p>だから、書く部分を引き受けることにしました。先生には、内容を確かめて、顧問先から「うちは対象？」と聞かれたときに答えることに時間を使っていただきたいと思っています。</p>
+
+        <div class="note-box">
+          <h3>運営者自身のこと</h3>
+          <p>運営者自身のことを少しだけ。私はこれまで、ご依頼を受けて調べ、文章にまとめてお渡しする調査の仕事と、制度の変更を文章にして届ける情報サービスの運営をしてきました。その中で感じてきたのは、専門の内容を持っている方ほど、書く時間の確保がいちばんの壁になっているということです。この代行は、その「書く時間」の部分を引き受けるために始めました。</p>
+        </div>
+      </section>
+
+      <!-- ③ こんな状態ではありませんか -->
+      <section aria-labelledby="sec-check">
+        <h2 id="sec-check">こんな状態ではありませんか</h2>
+        <ul class="checks">
+          <li><span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5 4.8 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>法改正のニュースを見て「顧問先に知らせなければ」と思うのに、その日の手続きと電話で一日が終わってしまう。</li>
+          <li><span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5 4.8 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>事務所だよりの原稿は、締切のない仕事なので、いつも後回しになる。</li>
+          <li><span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5 4.8 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>メルマガを書こうとして、何を題材にするかを決めるところで手が止まる。</li>
+          <li><span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5 4.8 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>送ってはいるけれど、顧問先が読んでいるのか、反応がよく分からない。</li>
+          <li><span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5 4.8 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>顧問先から「それ、うちも対象だったんですか」と後から聞かれて、もっと早く伝えておけばよかったと思ったことがある。</li>
+        </ul>
+        <p class="closing-line">ひとつでも思い当たるなら、それは先生の怠けではなく、書く時間が仕組みとして確保されていないだけかもしれません。まずは、いまの発信の状態を一緒に見てみませんか。</p>
+      </section>
+    </main>
+
+    <!-- 中盤CTA -->
+    <div class="cta-band">
+      <div class="wrap">
+        <div class="cta">
+          <a href="https://tally.so/r/8NeOGO" target="_blank" rel="noopener">無料レター診断に申し込む <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <!-- ④ 診断で分かること -->
+      <section aria-labelledby="sec-about">
+        <h2 id="sec-about">診断で分かること</h2>
+        <p>申込フォームにお書きいただいた内容をもとに、次の3つをメールでお返しします。</p>
+        <ol class="numbered">
+          <li><span class="item-title">いまの発信の状態：</span>事務所だより・メルマガ・定期連絡などで、顧問先やこれからお付き合いが始まるかもしれない会社に、何が届いていて、何が届いていないか。発信をしていない場合は、その前提でお返しします。</li>
+          <li><span class="item-title">まず直すとよい点（3点まで・優先順位つき）：</span>全部を一度に変える必要はありません。手をつける順番がわかるように、多くても3点に絞ります。</li>
+          <li><span class="item-title">見本レターのどこを見ればよいか：</span>改善点ごとに、見本レター2本のどの部分を見れば「うちの事務所に合うかどうか」を判断できるかをお伝えします。</li>
+        </ol>
+        <p>診断の返信だけで終わっていただいて構いません。</p>
+
+        <h3>診断の対象</h3>
+        <p>社労士事務所の先生向けの診断です。いまの発信の段階は問いません。</p>
+        <ul class="dots">
+          <li>事務所だよりやメルマガを、定期的に出している事務所</li>
+          <li>出しているが、不定期になっている、または止まっている事務所</li>
+          <li>まだ何も発信していないが、始めるかどうか考えている事務所</li>
+        </ul>
+      </section>
+
+      <!-- ⑤ 費用・返信・申込にかかる時間 -->
+      <section aria-labelledby="sec-terms">
+        <h2 id="sec-terms">費用・返信・申込にかかる時間</h2>
+        <dl class="facts">
+          <div class="row"><dt>費用</dt><dd>診断は無料です。</dd></div>
+          <div class="row"><dt>返信</dt><dd>お申し込みから2営業日以内に、メールでお返しします。</dd></div>
+          <div class="row"><dt>申込にかかる時間</dt><dd>短い入力で終わります。</dd></div>
+          <div class="row"><dt>営業日</dt><dd>土日祝日・年末年始を除く日です。</dd></div>
+        </dl>
+      </section>
+
+      <!-- ⑥ お申し込みのあとの流れ -->
+      <section aria-labelledby="sec-flow">
+        <h2 id="sec-flow">お申し込みのあとの流れ</h2>
+        <ol class="numbered">
+          <li><span class="item-title">申込：</span>このページのフォームから。短い入力で終わります。送信後、受付の確認メールをお送りします。</li>
+          <li><span class="item-title">診断の返信（2営業日以内）：</span>いまの状態、直すとよい点（3点まで）、見本レターのどこを見ればよいかをお送りします。ここで終わっていただいて構いません。</li>
+          <li><span class="item-title">15分の動画（希望者のみ）：</span>月次レター代行の中身を、もう少しくわしく知りたい方だけにご案内します。</li>
+          <li><span class="item-title">個別相談（希望者のみ）：</span>動画を見たうえで、話を聞いてみたいと思った方だけが対象です。</li>
+        </ol>
+        <p>動画と個別相談は、ご希望の方が、診断の返信に書いてある方法でお申し込みください。</p>
+      </section>
+
+      <!-- ⑦ 月次レター代行の内容 -->
+      <section aria-labelledby="sec-service">
+        <h2 id="sec-service">提供する商品の内容：月次レター代行</h2>
+        <p>顧問先に届けるレターを、毎月2本、こちらで用意して配信までお引き受けします。</p>
+        <ul class="dots">
+          <li>届けるレター：毎月2本（教育レター1本＋事例レター1本）</li>
+          <li>教育レター：法改正や制度の変更を、顧問先向けに解説するレター</li>
+          <li>事例レター：「こういう会社で、こうなった」という形で、同じ状況の会社が気づけるように書くレター</li>
+          <li>お引き受けする範囲（標準プラン）：企画・原稿作成・配信代行</li>
+          <li>初期構築費：0円</li>
+        </ul>
+        <p>原稿は、配信前に先生にご確認いただき、確認が取れてから配信します。先生に残るのは、届いた原稿に目を通すことです。</p>
+        <p>この代行のご案内は、診断の返信のあと、ご希望の方だけにお送りしています。診断を受けたからといって、契約の必要はありません。</p>
+
+        <h3>料金プラン（すべて税込）</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th scope="col">プラン</th><th scope="col">月額（税込）</th><th scope="col">内容</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="プラン" class="plan-name">原稿のみプラン</td>
+              <td data-label="月額（税込）" class="price">月額29,800円（税込）</td>
+              <td data-label="内容">月2本の原稿作成のみ。配信・リスト管理は含みません。</td>
+            </tr>
+            <tr class="standard">
+              <td data-label="プラン" class="plan-name">標準プラン</td>
+              <td data-label="月額（税込）" class="price">月額49,800円（税込）</td>
+              <td data-label="内容">月2本の企画・原稿作成・配信代行。</td>
+            </tr>
+            <tr>
+              <td data-label="プラン" class="plan-name">見込み客育成サポート（上位プラン）</td>
+              <td data-label="月額（税込）" class="price">月額99,800円（税込）</td>
+              <td data-label="内容">見込み客リストをお持ちの事務所向けの育成サポート。対象は、年商2,000万円級以上の事務所に限ります。</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>初期構築費は全プラン0円です。</p>
+
+        <h3>見本レター</h3>
+        <p>月次レター代行でお届けするレターの見本を2本、用意しています。</p>
+        <div class="sample">
+          <p class="sample-title">教育レター（見本）</p>
+          <p>「2027年10月から、36人以上の会社でパートの社会保険加入が広がります」。制度の変更を、結論・変更点の要点・自社で必要な対応と期限・相談のご案内・出典の順でまとめたレターです。</p>
+        </div>
+        <div class="sample">
+          <p class="sample-title">事例レター（見本）</p>
+          <p>店舗を持つ小売業のモデルケース。顧問先の状況・起きていた課題・社労士が取った対応・結果・同じ状況の会社へのチェック項目、の順で書いたレターです。実在の事例ではなく、モデルケースとして書いています。</p>
+        </div>
+        <p>どちらも、社労士事務所から顧問先へ送る文面として書いています。内容は2026年12月26日時点の日本年金機構の公表資料に基づきます。</p>
+        <p>見本レターは、診断のお申し込み後にご案内します。</p>
+      </section>
+
+      <!-- ⑧ 実績 -->
+      <section aria-labelledby="sec-record">
+        <h2 id="sec-record">実績</h2>
+        <p>調査を請け負うサービスとして、これまでに取引を2件完了し、評価は星5をいただいています。</p>
+        <p>月次レター代行そのものの実績ではありませんが、ご依頼の内容を読み取り、調べ、相手が使える形の文章にまとめる仕事として、お引き受けしてきました。</p>
+      </section>
+
+      <!-- よくある質問 -->
+      <section aria-labelledby="sec-faq">
+        <h2 id="sec-faq">よくある質問</h2>
+
+        <div class="faq-item">
+          <p class="faq-q"><span class="qmark">Q1.</span><span>診断を申し込んだら、代行を契約しないといけませんか。</span></p>
+          <p class="faq-a">いいえ。診断は無料で、返信を受け取って終わりにしていただいて構いません。15分の動画と個別相談は、ご希望の方だけにご案内します。</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q"><span class="qmark">Q2.</span><span>月次レター代行の費用はいくらですか。</span></p>
+          <p class="faq-a">プランは3つあります。原稿のみプランが月額29,800円（税込）、標準プラン（企画・原稿作成・配信代行）が月額49,800円（税込）、見込み客育成サポートが月額99,800円（税込）です。初期構築費は0円です。</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q"><span class="qmark">Q3.</span><span>いまは何も発信していません。それでも診断を受けられますか。</span></p>
+          <p class="faq-a">はい。フォームの「いまの発信の状況」で「出していない」を選んでください。その前提で、始めるならどこからがよいかをお返しします。</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q"><span class="qmark">Q4.</span><span>診断の返信は、どんな形で届きますか。</span></p>
+          <p class="faq-a">メールで届きます。いまの発信の状態、まず直すとよい点（3点まで・優先順位つき）、見本レターのどこを見ればよいか、の順に書いています。</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q"><span class="qmark">Q5.</span><span>顧問先の情報を書く必要はありますか。</span></p>
+          <p class="faq-a">ありません。診断に必要なのは、事務所の発信の状況と、困っていることだけです。顧問先の会社名や個人の名前は書かないでください。</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- 最下部CTA -->
+    <div class="final-cta">
+      <div class="wrap">
+        <p>まずは無料診断から。いまの発信の状態を、2営業日以内にメールでお返しします。</p>
+        <div class="cta">
+          <a href="https://tally.so/r/8NeOGO" target="_blank" rel="noopener">無料レター診断に申し込む <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- フッター -->
+    <footer>
+      <div class="wrap">
+        <p>運営者：制度編集舎</p>
+        <p>お問い合わせ：メールにてお願いいたします（<a href="mailto:seido.henshusha@gmail.com">seido.henshusha@gmail.com</a>）</p>
+        <p class="foot-note">※お問い合わせはメールのみで受け付けています。電話番号の掲載はありません。</p>
+      </div>
+    </footer>
+
+    <!-- Count clicks that proceed to the Tally diagnosis form (event name: to_tally_form) -->
+    <script>
+      document.querySelectorAll('a[href*="tally.so/r/8NeOGO"]').forEach(function (el, i) {
+        el.addEventListener('click', function () {
+          gtag('event', 'to_tally_form', { cta_index: i + 1 });
+        });
+      });
+    </script>
+  </body>
+</html>
